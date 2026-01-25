@@ -1,0 +1,9 @@
+# PID Configuration
+kp 2.0
+ki 0.5
+kd 0.1
+setpoint 100.0
+dt 0.01
+simulation_time 10.0
+plant_mass 1.0
+plant_damping 0.5
